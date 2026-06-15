@@ -19,7 +19,9 @@ export default function Home(){
         if(nouvelleNote == "")
             return
         setNotes([...notes , nouvelleNote])
+
         setNouvelleNote("")
+        
     }
 
     function supprimerNotes(index: number){
